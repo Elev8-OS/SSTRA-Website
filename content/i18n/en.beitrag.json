@@ -29,7 +29,7 @@
   "Die Einzelmitgliedschaft richtet sich an Gastgeberinnen und Gastgeber mit höchstens drei Objekten, die nebenberuflich vermieten. Der Umsatz spielt keine Rolle. Wer mehr als drei Objekte bewirtschaftet, hauptberuflich oder gewerbsmässig vermietet oder Dienstleistungen und Software für die Kurzzeitvermietung anbietet, wechselt in Stufe 1 oder höher.": "Individual membership is for hosts with up to three properties who rent as a side activity. Revenue does not matter. Anyone who manages more than three properties, rents full-time or commercially, or offers services and software for short-term rentals moves to tier 1 or higher.",
   "Leistungen für alle Mitglieder": "Benefits for all members",
   "Diese Leistungen stehen allen Mitgliedern zu, vom Einzelmitglied bis zur Stufe 6.": "These benefits are available to all members, from individual members up to tier 6.",
-  "Vergünstigung auf Konferenztickets: CHF 20 pro Ticket, bis drei Tickets pro Jahr": "Conference ticket discount: CHF 20 per ticket, up to three tickets per year",
+  "Vergünstigung auf Konferenztickets: CHF 20 pro Ticket (Einzelmitglieder: ein Ticket pro Jahr, ab Stufe 1: bis drei Tickets pro Jahr)": "Conference ticket discount: CHF 20 per ticket (individual members: one ticket per year, from tier 1: up to three tickets per year)",
   "bis CHF 60": "up to CHF 60",
   "Zugang zur jährlichen Marktstudie inklusive Kennzahlen und Rohdaten": "Access to the annual market study, including key figures and raw data",
   "Vorlagen, Musterverträge und Checklisten im Mitgliederbereich": "Templates, model contracts and checklists in the members' area",
@@ -66,7 +66,7 @@
   "Auf Rechnung, per Banküberweisung": "By invoice, bank transfer",
   "Bevorzugte Zahlungsart. Du erhältst eine Rechnung mit QR-Einzahlungsschein.": "Preferred payment method. You receive an invoice with a QR payment slip.",
   "und die Statuten sowie die Beitragsordnung des Verbands. *": "and the association's statutes and fee regulations. *",
-  "Mitglieder des Verbands erhalten CHF 20 Vergünstigung pro Ticket, bis zu drei Tickets pro Jahr. Die Mitgliedschaft startet ab CHF 90 pro Jahr. Einzelheiten zur Einlösung und zum Ticketverkauf folgen mit dem Programm.": "Association members get CHF 20 off each ticket, up to three tickets per year. Membership starts at CHF 90 per year. Details on redeeming and selling tickets will follow with the programme."
+  "Mitglieder des Verbands erhalten CHF 20 Vergünstigung pro Ticket: Einzelmitglieder für ein Ticket pro Jahr, ab Stufe 1 für bis zu drei Tickets pro Jahr. Die Mitgliedschaft startet ab CHF 90 pro Jahr. Einzelheiten zur Einlösung und zum Ticketverkauf folgen mit dem Programm.": "Association members get CHF 20 off each ticket: individual members for one ticket per year, from tier 1 for up to three tickets per year. Membership starts at CHF 90 per year. Details on redeeming and selling tickets will follow with the programme."
  },
  "client": {
   "Einzelmitglied": "Individual member",
