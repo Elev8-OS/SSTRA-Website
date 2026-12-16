@@ -7,7 +7,7 @@
     "titel": "Leistungen für alle Mitglieder",
     "lead": "Diese Leistungen stehen allen Mitgliedern zu, vom Einzelmitglied bis zur Stufe 6.",
     "items": [
-      { "t": "Vergünstigung auf Konferenztickets: CHF 20 pro Ticket, bis drei Tickets pro Jahr", "wert": "bis CHF 60", "tEinzel": "Vergünstigung auf Konferenztickets: CHF 20 für ein Ticket pro Jahr" },
+      { "t": "Vergünstigung auf Konferenztickets: CHF 20 pro Ticket (Einzelmitglieder: ein Ticket pro Jahr, ab Stufe 1: bis drei Tickets pro Jahr)", "wert": "bis CHF 60", "tEinzel": "Vergünstigung auf Konferenztickets: CHF 20 für ein Ticket pro Jahr" },
       { "t": "Zugang zur jährlichen Marktstudie inklusive Kennzahlen und Rohdaten", "wert": "CHF 150" },
       { "t": "Vorlagen, Musterverträge und Checklisten im Mitgliederbereich", "wert": "CHF 250" },
       { "t": "Aufzeichnungen aller Webinare und Referate im Mitgliederbereich", "wert": "CHF 120" },

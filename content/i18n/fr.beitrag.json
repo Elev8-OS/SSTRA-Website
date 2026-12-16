@@ -29,7 +29,7 @@
   "Die Einzelmitgliedschaft richtet sich an Gastgeberinnen und Gastgeber mit höchstens drei Objekten, die nebenberuflich vermieten. Der Umsatz spielt keine Rolle. Wer mehr als drei Objekte bewirtschaftet, hauptberuflich oder gewerbsmässig vermietet oder Dienstleistungen und Software für die Kurzzeitvermietung anbietet, wechselt in Stufe 1 oder höher.": "L'adhésion individuelle s'adresse aux hôtes qui gèrent au maximum trois objets, à titre accessoire. Le chiffre d'affaires n'entre pas en ligne de compte. Celui qui gère plus de trois objets, loue à titre principal ou professionnel, ou propose des services et des logiciels pour la location de courte durée passe au niveau 1 ou supérieur.",
   "Leistungen für alle Mitglieder": "Prestations pour tous les membres",
   "Diese Leistungen stehen allen Mitgliedern zu, vom Einzelmitglied bis zur Stufe 6.": "Ces prestations sont accessibles à tous les membres, du membre individuel au niveau 6.",
-  "Vergünstigung auf Konferenztickets: CHF 20 pro Ticket, bis drei Tickets pro Jahr": "Réduction sur les billets de conférence : CHF 20 par billet, jusqu'à trois billets par an",
+  "Vergünstigung auf Konferenztickets: CHF 20 pro Ticket (Einzelmitglieder: ein Ticket pro Jahr, ab Stufe 1: bis drei Tickets pro Jahr)": "Réduction sur les billets de conférence : CHF 20 par billet (membres individuels : un billet par an, dès le niveau 1 : jusqu'à trois billets par an)",
   "bis CHF 60": "jusqu'à CHF 60",
   "Zugang zur jährlichen Marktstudie inklusive Kennzahlen und Rohdaten": "Accès à l'étude de marché annuelle, avec indicateurs et données brutes",
   "Vorlagen, Musterverträge und Checklisten im Mitgliederbereich": "Modèles, contrats types et listes de contrôle dans l'espace membres",
@@ -66,7 +66,7 @@
   "Auf Rechnung, per Banküberweisung": "Sur facture, par virement bancaire",
   "Bevorzugte Zahlungsart. Du erhältst eine Rechnung mit QR-Einzahlungsschein.": "Mode de paiement privilégié. Tu reçois une facture avec bulletin de versement QR.",
   "und die Statuten sowie die Beitragsordnung des Verbands. *": "et les statuts ainsi que le règlement des cotisations de l'association. *",
-  "Mitglieder des Verbands erhalten CHF 20 Vergünstigung pro Ticket, bis zu drei Tickets pro Jahr. Die Mitgliedschaft startet ab CHF 90 pro Jahr. Einzelheiten zur Einlösung und zum Ticketverkauf folgen mit dem Programm.": "Les membres de l'association bénéficient de CHF 20 de réduction par billet, jusqu'à trois billets par an. L'adhésion débute à CHF 90 par an. Les détails sur l'utilisation et la vente des billets suivront avec le programme."
+  "Mitglieder des Verbands erhalten CHF 20 Vergünstigung pro Ticket: Einzelmitglieder für ein Ticket pro Jahr, ab Stufe 1 für bis zu drei Tickets pro Jahr. Die Mitgliedschaft startet ab CHF 90 pro Jahr. Einzelheiten zur Einlösung und zum Ticketverkauf folgen mit dem Programm.": "Les membres de l'association bénéficient de CHF 20 de réduction par billet : les membres individuels pour un billet par an, dès le niveau 1 pour jusqu'à trois billets par an. L'adhésion débute à CHF 90 par an. Les détails sur l'utilisation et la vente des billets suivront avec le programme."
  },
  "client": {
   "Einzelmitglied": "Membre individuel",
